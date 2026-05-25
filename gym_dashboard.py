@@ -521,7 +521,7 @@ with tab3:
         fig = px.scatter(
             filtered, x="BMI", y="Fat_Percentage",
             color="Gender", color_discrete_map={"Male": COLORS["accent3"], "Female": COLORS["accent2"]},
-            trendline="ols", opacity=0.6,
+            opacity=0.6,
             size="Calories_Burned", size_max=12,
             hover_data=["Age", "Workout_Type"],
         )
